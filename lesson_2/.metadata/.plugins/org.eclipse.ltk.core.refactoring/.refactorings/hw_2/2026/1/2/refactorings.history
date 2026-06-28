@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;hw_2.String&apos; to &apos;StringEx&apos;&#x0D;&#x0A;- Original project: &apos;hw_2&apos;&#x0D;&#x0A;- Original element: &apos;hw_2.String&apos;&#x0D;&#x0A;- Renamed element: &apos;hw_2.StringEx&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;String&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;hw_2{String.java[String" matchStrategy="1" name="StringEx" qualified="false" references="true" similarDeclarations="false" stamp="1767777883011" textual="false" version="1.0"/>
+</session>

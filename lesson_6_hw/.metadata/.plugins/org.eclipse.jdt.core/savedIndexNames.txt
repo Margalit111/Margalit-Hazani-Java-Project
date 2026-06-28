@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+C:\Users\user\Desktop\הנדסת תוכנה\קבצים שלי\java\lesson_6_hw\.metadata\.plugins\org.eclipse.jdt.core
+457573020.index
+740844291.index
+1865797976.index

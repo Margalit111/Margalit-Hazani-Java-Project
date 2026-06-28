@@ -1,0 +1,38 @@
+package lambda;
+
+import java.util.Arrays;
+import java.util.Comparator;
+import java.util.List;
+
+
+public class Main {
+	
+
+
+	public static void main(String[] args) {
+		List<Student> students = Arrays.asList(
+			    new Student("אבי", "123456789", 20, 95),
+			    new Student("בני", "987654321", 15, 70),
+			    new Student("גדי", "123666666", 19, 97),
+			    new Student("דני", "987655555", 17, 100),
+			    new Student("הני", "123454444", 18, 95),
+			    new Student("ורד", "987654333", 17, 80)
+			);
+		List<Student> clever=students.stream().filter(s->s.getAverage()>=90).toList();
+		List<Student> startWithB=students.stream().filter(s->s.getName().toLowerCase().startsWith("b")).toList();
+		boolean flag=students.stream().allMatch(s->s.getAge()>=12&&s.getAge()<=18);
+		if(flag)
+			System.out.println("yes");
+		List<String> lowGrades=students.stream().filter(s->s.getAverage()<70).map(Student::getId).toList();
+		students.forEach(s->{s.setAge(s.getAge()+1);
+		s.setAverage(s.getAverage()+5);});
+		students.sort(Student::compareByName);
+		students.sort(Comparator.comparing((Student s)->s.getName().charAt(2))
+				.thenComparing(Student::getId));
+		long cleverUnder15=clever.stream().filter(c->c.getAge()<15).count();
+	
+		System.out.println(cleverUnder15 );
+		List<String>special=students.stream().filter(s->s.getName().startsWith("A")).filter(s->s.getId().contains("9")).map(Student::getName).toList();
+	}
+
+}

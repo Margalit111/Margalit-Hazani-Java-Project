@@ -1,0 +1,19 @@
+package wait;
+
+public class Stand {
+	private String prodactName;
+	private double price;
+	private boolean available;
+	private int currCount;
+
+	public Stand(String prodactName) {
+		super();
+		this.prodactName = prodactName;
+	}
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

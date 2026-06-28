@@ -1,0 +1,29 @@
+package maps;
+
+import java.util.HashMap;
+
+
+public class ex_7 {
+
+	public static void main(String[] args) {
+		HashMap<Character,Integer> h= new HashMap<>();
+		char c='א';
+		String s;
+		for (int i = 1; i <10; i++) {
+				h.put(c, i);
+				c++;}
+		for (int i = 1; i <10; i++) {
+			if(c=='ם'||c=='ן'||c=='ץ'||c=='ף'||c=='ך') {
+				i--;}
+			h.put(c, i*10);
+			c++;}
+		for (int i = 1; i <5; i++) {
+			if(c=='ם'||c=='ן'||c=='ץ'||c=='ף'||c=='ך') {
+				i--;
+			}
+			h.put(c, i*100);
+			c++;}
+		System.out.println(h);
+	}}
+
+
